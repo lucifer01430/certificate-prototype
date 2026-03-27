@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tree Plantation Certificate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #f0f4ef;
+      font-family: "Poppins", sans-serif;
+    }
+    .sheet {
+      width: 210mm;
+      max-height: 297mm;
+      margin: 20px auto;
+      padding: 30mm 20mm;
+      background: #fff;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+
+      /* background image */
+      background-image: url("certificate-background.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      box-sizing: border-box;
+    }
+    @media print {
+      @page { size: A4; margin: 0; }
+      body { background: #fff; }
+      .sheet { margin: 0; box-shadow: none; }
+    }
+    h1.title {
+      text-align: center;
+      font-weight: 800;
+      font-size: 31pt;
+      margin: 18mm 0 6mm;
+      color: #1f3a1d;
+    }
+    p.subtitle {
+      text-align: center;
+      font-size: 16pt;
+      margin: -6px 0 14mm;
+      color: #3e5a3b;
+    }
+    .recipient {
+      text-align: center;
+      font-weight: 800;
+      font-size: 28pt;
+      margin: -38px 0 4mm;
+      text-transform: uppercase;
+      color: #1f3a1d;
+    }
+    .trees {
+      text-align: center;
+      font-weight: 800;
+      font-size: 26pt;
+      margin: 2mm 0 2mm;
+      margin-top: -29px;
+      color: #1f3a1d;
+    }
+    .small {
+      font-size: 13pt;
+      text-align: center;
+      color: #3e5a3b;
+    }
+    .impact {
+      margin: 8mm 09;
+      font-size: 11pt;
+      line-height: 1.5;
+      color: #1f3a1d;
+    }
+    .impact ul {
+      margin: 6mm 0 0;
+      padding-left: 15px;
+    }
+    .impact li {
+      margin: 3mm 0;
+    }
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      margin: 8mm 0 8mm;
+      font-size: 13pt;
+    }
+    .meta .label {
+      font-weight: 600;
+      color: #2b2b2b;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-top: auto;
+    }
+    .qr {
+      width: 22mm;
+      height: 22mm;
+      border: 1px solid #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10pt;
+      background: #fff;
+    }
+    .e-sign{
+      height: 8mm;
+      width: 35mm;
+    }
+    .sign {
+      text-align: right;
+      
+    }
+    .sign .name {
+      font-weight: 700;
+      font-size: 11pt;
+    }
+    .sign .role {
+      font-size: 11pt;
+      color: #3e5a3b;
+    }
+    .quote {
+      text-align: center;
+      font-style: italic;
+      color: #345238;
+      font-size: 11pt;
+      margin: -28mm 0 0;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sheet">
+    <h1 class="title">TREE PLANTATION CERTIFICATE</h1>
+    <p class="subtitle">This certifies that</p>
+
+    <div class="recipient">[RECIPIENT NAME]</div>
+    <p class="subtitle">has contributed to a greener planet by planting</p>
+    <div class="trees">[NUMBER OF TREES] TREES</div>
+
+    <p class="small">Certificate ID: [UNIQUE CODE]</p>
+
+    <div class="impact">
+      <strong>Impact Statement:</strong><br>
+      Through this contribution, you’ve supported sustainable forestry and biodiversity restoration.  
+      By planting [Number of Trees] trees, you are helping to:
+      <ul>
+        <li>Offset approximately 21 kg of CO₂ emissions annually</li>
+        <li>Restore degraded land and enhance soil health</li>
+        <li>Create a natural habitat for wildlife and pollinators</li>
+        <li>Empower local communities through green employment</li>
+      </ul>
+    </div>
+
+    <div class="meta">
+      <div>
+        <div class="label">Project Location:</div>
+        <div>[Forest / Region Name]</div> 
+         <div class="label">Planted On:</div>
+        <div>[Date of Plantation]</div>
+      </div>
+      <div>
+     <img class="e-sign"src="signature.png" alt="">
+         <div class="sign">
+        <div class="name">Saurabh Gupta</div> 
+        <div class="role">Founder &amp; CEO,<br><b> GrowUp My Tree</b></div>
+      </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="qr">[QR CODE]</div>
+    </div>
+
+    <p class="quote">"Every tree planted is a promise to future generations."</p>
+  </div>
+
+</body>
+</html>
